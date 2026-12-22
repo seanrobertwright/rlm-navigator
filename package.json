@@ -1,5 +1,6 @@
 {
   "name": "rlm-navigator",
+  "license": "SEE LICENSE IN LICENSE",
   "version": "2.3.0",
   "description": "Token-efficient codebase navigation for AI-assisted coding",
   "bin": {
